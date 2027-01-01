@@ -1,0 +1,31 @@
+{
+  "repository": {
+    "root": "",
+    "canonical_remote": "",
+    "owner": "",
+    "name": "",
+    "node_id": ""
+  },
+  "project": {
+    "id": "",
+    "number": null,
+    "url": "",
+    "field_ids": {},
+    "field_value_ids": {},
+    "view_ids": {}
+  },
+  "intents": {
+    "<native-intent-id>": {
+      "stage_items": {
+        "<native-stage-id>": {
+          "stable_key": "",
+          "item_id": "",
+          "sync_state": "",
+          "pending_reason": "",
+          "pending_at": "",
+          "last_verified_at": ""
+        }
+      }
+    }
+  }
+}

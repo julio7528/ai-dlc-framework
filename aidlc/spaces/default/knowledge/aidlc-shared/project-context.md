@@ -16,6 +16,10 @@ A new link-in-bio platform inspired by Linktree is in business discovery. This d
 
 Start with this map, then retrieve only sources relevant to the task. The space's `intents/` contains intent records; `memory/` contains layered rules; `knowledge/` holds shared knowledge and user-owned originals. Do not create an intent merely to populate this map.
 
+## Progressive context navigation
+
+Use the repository [context index](../../../../../context/README.md) to find the relevant phase and stage summary after identifying the active native intent and state. Load only what the task needs. Context files are summaries and links, not a second workflow state or replacement for native artifacts, approvals, and audit history. Update affected summaries with material work and point to authoritative evidence.
+
 ## Private learning reference
 
 David J. Bland, *Testing Business Ideas: A Field Guide for Rapid Experimentation*: `aidlc/spaces/default/knowledge/documents/private/Testing Business Ideas - A Field Guide for Rapid -- Bland David J.pdf`. Private, local, on demand; consult only when needed. Do not onboard, index, copy its full text, or treat it as project evidence. Both `documents/private/` and derived `documentkb/` are Git ignored. DocumentKB is framework-owned when used for other documents.

@@ -27,4 +27,9 @@ imports them as the matching phase rule.
 - Avoid jargon unless defined in a glossary
 - Success metrics must be measurable — avoid vague outcomes like "improved performance"
 
+## GitHub Projects synchronization
+
+- For native Ideation stage starts and recorded transitions, synchronize the matching repository/intent/stage card through the authorized official GitHub Projects MCP after native state/evidence is written and before reporting the outcome. Keep discovery status and evidence summaries sanitized; never publish full Challenge text, private evidence, or internal paths.
+- Leave applicability unassessed and status Not Started until the native plan is agreed. After plan approval, mark omitted conditional stages Not Applicable with the approved reason; never mark an omission Done. Follow the [canonical Project guide](../../knowledge/aidlc-shared/methodology/PROJECTS-INTEGRATION-GUIDE.md).
+
 ## Corrections

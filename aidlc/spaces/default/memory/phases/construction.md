@@ -27,4 +27,9 @@ imports them as the matching phase rule.
 - Validate and sanitize all inputs at system boundaries
 - Flag any code that bypasses authentication or authorization checks
 
+## GitHub Projects synchronization
+
+- After each native Construction start, blocker, awaiting-review/approval transition, verified completion, reopen, or approved target-date change is written, update the mapped Project item through the authorized official MCP and read it back before reporting the outcome. Do not mark Done until applicable native criteria and required approval are satisfied.
+- Publish only a short sanitized summary and safe reference. Never include code, secrets, user records, private evidence, or internal paths. Follow the [canonical Project guide](../../knowledge/aidlc-shared/methodology/PROJECTS-INTEGRATION-GUIDE.md).
+
 ## Corrections

@@ -26,4 +26,9 @@ imports them as the matching phase rule.
 - Runbooks must include escalation paths and contact information
 - Post-incident reviews are required for any P1/P2 incident — document timeline, root cause, and prevention
 
+## GitHub Projects synchronization
+
+- Project status and dates must reflect recorded native Operation state and verified events only. Use approved plan dates for targets, leave unknown dates blank, and do not infer completion from a manual Project move.
+- After a recorded Operation transition, blocker, awaiting-review/approval state, completion, reopen, or approved target-date change, synchronize the mapped item through the authorized official MCP and verify by read-back before reporting the outcome. Follow the [canonical Project guide](../../knowledge/aidlc-shared/methodology/PROJECTS-INTEGRATION-GUIDE.md).
+
 ## Corrections
